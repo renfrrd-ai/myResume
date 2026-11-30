@@ -24,11 +24,11 @@
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
-\addtolength{\oddsidemargin}{-0.6in}
-\addtolength{\evensidemargin}{-0.6in}
-\addtolength{\textwidth}{1.2in}
-\addtolength{\topmargin}{-.85in}
-\addtolength{\textheight}{1.55in}
+\addtolength{\oddsidemargin}{-0.7in}
+\addtolength{\evensidemargin}{-0.7in}
+\addtolength{\textwidth}{1.4in}
+\addtolength{\topmargin}{-.9in}
+\addtolength{\textheight}{1.65in}
 
 \urlstyle{same}
 \raggedbottom
@@ -36,7 +36,7 @@
 \setlength{\tabcolsep}{0in}
 
 \titleformat{\section}
-{\vspace{-10pt}\scshape\raggedright\large}
+{\vspace{-12pt}\scshape\raggedright\large}
 {}
 {0em}
 {}
@@ -62,7 +62,7 @@
 }
 
 \newcommand{\resumeItemListEnd}{
-\end{itemize}\vspace{2pt}
+\end{itemize}\vspace{1pt}
 }
 
 \newcommand{\resumeSubHeadingListStart}{
@@ -164,9 +164,13 @@ unseen misconceptions; shipping a live demo that logs tutors' picks from the top
 {Self-hosted deployment platform (PaaS) for my own projects}
 {Next.js, TypeScript, Docker, Caddy, BullMQ, Redis, PostgreSQL}
 \resumeItemListStart
-\resumeItem{Built a PaaS for 8 of my sites: each git push triggers a BullMQ image build and goes live at its own HTTPS subdomain.}
-\resumeItem{Made deploys zero-downtime: a new container must pass a health check before Caddy switches traffic; one-click rollback.}
-\resumeItem{Cut hosting costs by about 70\% (\$60 to \$17/month) by moving 8 sites onto one hardened VPS, with backups to R2.}
+\resumeItem{Built a personal PaaS that hosts 8 of my sites: a git push fires a GitHub webhook, a BullMQ worker builds a
+commit-tagged image, and the app goes live at its own subdomain with automatic HTTPS via Caddy.}
+\resumeItem{Made deploys zero-downtime: each new container must pass a health check before Caddy switches traffic, so a failed build
+never takes down the live version, with one-click rollback that skips the rebuild.}
+\resumeItem{Hardened the VPS with an idempotent setup script: firewall on ports 22/80/443, key-only SSH, fail2ban, auto-updates.}
+\resumeItem{Cut hosting costs by about 70\% (\$60 to \$17/month) by moving 8 sites from several providers onto one VPS, with one-click
+Postgres and Redis on a private Docker network, connection strings injected into linked apps and backups to Cloudflare R2.}
 \resumeItemListEnd
 \resumeSubheading
 {\href{https://ml.renfred.dev}{Neural Network Visualizer}}
@@ -174,8 +178,10 @@ unseen misconceptions; shipping a live demo that logs tutors' picks from the top
 {Interactive article showing what neural network layers compute, one number at a time}
 {JavaScript, HTML Canvas}
 \resumeItemListStart
-\resumeItem{Built six interactive chapters (perceptron to attention); click any neuron to see its real weighted sum and bias.}
-\resumeItem{Convolution tab: draw on an image and watch a 3$\times$3 kernel fill the feature map step by step, then pool it down.}
+\resumeItem{Built six interactive chapters (perceptron, dense networks, convolution, pooling, RNNs, attention); click any neuron to see
+its weighted sum and bias with the real numbers, or follow one attention row from query--key scores through softmax.}
+\resumeItem{Convolution tab: draw on an image and watch a 3$\times$3 kernel fill the feature map step by step, with a dozen preset filters
+(Sobel, Laplacian), custom kernels, stride and padding, then run it on a 160$\times$160 upload and pool it down to 20$\times$20.}
 \resumeItemListEnd
 \resumeSubheading
 {\href{https://uofthub.com}{uofthub}}
