@@ -97,7 +97,7 @@
 {Mississauga, ON}
 \resumeItemListStart
 \resumeItem{GPA 4.0 / 4.0; Dean's List (Year 1); Lester B. Pearson Scholarship; UTM Entrance Award.}
-\resumeItem{Coursework: Applied AI, Software Design, Theory of Computation, Statistics; Winter 2027: Machine Learning, Algorithms, Systems Programming.}
+\resumeItem{Coursework: Applied AI, Software Design, Theory of Computation; Winter 2027: Machine Learning, Algorithms, Systems Programming.}
 \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -124,9 +124,8 @@
 \resumeItem{Reduced grading time by 30\% in a live pilot at a secondary school by replacing its separate assessment tools with one
 system: exam creation, scanned scripts, grading, course analytics and per-student feedback in a single workflow.}
 \resumeItem{Launched a live pilot with 16 teachers and 122 students across 5 subjects in four months, building the full stack solo.}
-\resumeItem{Removed export-and-reconcile work by putting auth, courses, exam delivery and grading on one PostgreSQL data model,
-with a separate role and view for each type of staff member.}
-\resumeItem{Kept the app responsive with async grading jobs and Redis caching; containerized every service with Docker.}
+\resumeItem{Unified auth, courses, exam delivery and grading in one PostgreSQL data model with role-scoped staff views, and moved
+grading into async Redis-backed jobs across Dockerized services.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -185,10 +184,11 @@ fail2ban), with one-click Postgres and Redis on a private Docker network and bac
 {Open-source project-sharing platform for U of T students across all faculties}
 {TypeScript, React, Fastify, PostgreSQL, Prisma}
 \resumeItemListStart
-\resumeItem{Architected a TypeScript monorepo (pnpm workspaces) with a shared types package, so the React frontend and Fastify API
-share one contract and type errors surface at build time; GitHub Actions runs typecheck, tests, lint and build on every push.}
-\resumeItem{Delivered live updates with PostgreSQL LISTEN/NOTIFY; added U of T sign-in (Entra ID), Cloudflare R2 storage,
-and AI-powered project search with a keyword fallback so discovery still works if the model is down.}
+\resumeItem{Architected a pnpm TypeScript monorepo with a shared types package, so the React app and Fastify API share one contract.}
+\resumeItem{Built natural-language search: an LLM turns queries like ``robotics at UTM this term'' into a closed, Zod-validated filter
+schema (OpenAI structured outputs), so model output never reaches SQL; per-student daily budgets cap cost.}
+\resumeItem{Added ranked PostgreSQL full-text search (GIN index, prefix matching) as the fallback when the model is down or over budget;
+added live updates (LISTEN/NOTIFY), U of T sign-in (Entra ID) and LLM drafting of posts from a pasted repo link.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
