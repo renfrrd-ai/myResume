@@ -146,7 +146,6 @@ student accounts, course content, assessments and the admin dashboards staff use
 {Ogun State, Nigeria}
 \resumeItemListStart
 \resumeItem{Automated quiz generation, marking and reporting end to end with Python and Pandas, cutting turnaround by about 50\%.}
-\resumeItem{Built \href{https://mathsqueteers.com}{mathsqueteers.com} for its STEM programme: programme pages, a resources hub and online registration (PHP).}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -155,6 +154,17 @@ student accounts, course content, assessments and the admin dashboards staff use
 \section{Projects}
 \resumeSubHeadingListStart
 \resumeSubheading
+{Misconception Detector}
+{In progress (Dec. 2026)}
+{Diagnoses the misconception behind a student's wrong math answer}
+{PyTorch, sentence-transformers, FAISS, FastAPI, ONNX}
+\resumeItemListStart
+\resumeItem{Building a two-stage ranker over Eedi's teacher-labeled misconception catalog: a bge-small bi-encoder fine-tuned with mined
+hard negatives retrieves the top 50 from FAISS and a cross-encoder reranks them; an LLM writes the explanation only.}
+\resumeItem{Evaluating every config with one reproducible harness (MAP@25, p95 latency, cost per 1k queries) on question-level splits and
+unseen misconceptions; shipping a live demo that logs tutors' picks from the top 5 as new training pairs.}
+\resumeItemListEnd
+\resumeSubheading
 {\href{https://ml.renfred.dev}{Neural Network Visualizer}}
 {}
 {Interactive article showing what neural network layers compute, one number at a time}
@@ -162,8 +172,7 @@ student accounts, course content, assessments and the admin dashboards staff use
 \resumeItemListStart
 \resumeItem{Built six interactive chapters (perceptron, dense networks, convolution, pooling, RNNs, attention); click any neuron to see
 its weighted sum and bias with the real numbers, or follow one attention row from query--key scores through softmax.}
-\resumeItem{Convolution tab: draw on an image and watch a 3$\times$3 kernel fill the feature map step by step, with a dozen preset filters
-(Sobel, Laplacian), custom kernels, stride and padding, then run it on a 160$\times$160 upload and pool it down to 20$\times$20.}
+\resumeItem{Convolution tab: draw on an image and watch a 3$\times$3 kernel fill the feature map step by step, then pool it down.}
 \resumeItemListEnd
 \resumeSubheading
 {\href{https://unstakd.com}{Unstakd}}
@@ -175,8 +184,6 @@ its weighted sum and bias with the real numbers, or follow one attention row fro
 commit-tagged image, and the app goes live at its own subdomain with automatic HTTPS via Caddy.}
 \resumeItem{Made deploys zero-downtime: each new container must pass a health check before Caddy switches traffic, so a failed build never takes
 down the live version, with one-click rollback that skips the rebuild.}
-\resumeItem{Cut hosting costs by about 70\% (\$60 to \$17/month) by moving 8 sites onto one hardened VPS (firewall, key-only SSH,
-fail2ban), with one-click Postgres and Redis on a private Docker network and backups to Cloudflare R2.}
 \resumeItemListEnd
 \resumeSubheading
 {\href{https://uofthub.com}{uofthub}}
@@ -184,11 +191,8 @@ fail2ban), with one-click Postgres and Redis on a private Docker network and bac
 {Open-source project-sharing platform for U of T students across all faculties}
 {TypeScript, React, Fastify, PostgreSQL, Prisma}
 \resumeItemListStart
-\resumeItem{Architected a pnpm TypeScript monorepo with a shared types package, so the React app and Fastify API share one contract.}
 \resumeItem{Built natural-language search: an LLM turns queries like ``robotics at UTM this term'' into a closed, Zod-validated filter
 schema (OpenAI structured outputs), so model output never reaches SQL; per-student daily budgets cap cost.}
-\resumeItem{Added ranked PostgreSQL full-text search (GIN index, prefix matching) as the fallback when the model is down or over budget;
-added live updates (LISTEN/NOTIFY), U of T sign-in (Entra ID) and LLM drafting of posts from a pasted repo link.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
