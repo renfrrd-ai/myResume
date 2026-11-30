@@ -24,11 +24,11 @@
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
-\addtolength{\oddsidemargin}{-0.7in}
-\addtolength{\evensidemargin}{-0.7in}
-\addtolength{\textwidth}{1.4in}
-\addtolength{\topmargin}{-.9in}
-\addtolength{\textheight}{1.65in}
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-.85in}
+\addtolength{\textheight}{1.55in}
 
 \urlstyle{same}
 \raggedbottom
@@ -36,7 +36,7 @@
 \setlength{\tabcolsep}{0in}
 
 \titleformat{\section}
-{\vspace{-12pt}\scshape\raggedright\large}
+{\vspace{-10pt}\scshape\raggedright\large}
 {}
 {0em}
 {}
@@ -62,7 +62,7 @@
 }
 
 \newcommand{\resumeItemListEnd}{
-\end{itemize}\vspace{1pt}
+\end{itemize}\vspace{2pt}
 }
 
 \newcommand{\resumeSubHeadingListStart}{
@@ -111,9 +111,8 @@
 {\href{https://penciil.com}{Penciil} $\cdot$ Assessment Platform for Schools}
 {React.js, Node.js, PostgreSQL, Redis, Docker}
 \resumeItemListStart
-\resumeItem{Reduced grading time by 30\% in a live pilot at a secondary school by replacing its separate assessment tools with one
-system: exam creation, scanned scripts, grading, course analytics and per-student feedback in a single workflow.}
-\resumeItem{Launched a live pilot with 16 teachers and 122 students across 5 subjects in four months, building the full stack solo.}
+\resumeItem{Reduced grading time by 30\% in a live secondary-school pilot (16 teachers, 122 students, 5 subjects), built solo in four
+months, by replacing separate tools with one system: exam creation, scanned scripts, grading, analytics and feedback.}
 \resumeItem{Removed export-and-reconcile work by putting auth, courses, exam delivery and grading on one PostgreSQL data model,
 with a separate role and view for lecturers, TAs, heads of department and administrators.}
 \resumeItem{Kept the app responsive with async grading jobs and Redis caching; containerized every service with Docker.}
@@ -188,8 +187,7 @@ its weighted sum and bias with the real numbers, or follow one attention row fro
 {Open-source project-sharing platform for U of T students across all faculties}
 {TypeScript, React, Fastify, PostgreSQL, Prisma}
 \resumeItemListStart
-\resumeItem{Built natural-language search: an LLM turns queries like ``robotics at UTM this term'' into a closed, Zod-validated filter
-schema (OpenAI structured outputs), so model output never reaches SQL; per-student daily budgets cap cost.}
+\resumeItem{Built natural-language search: an LLM fills a closed, Zod-validated filter schema, so model output never touches SQL.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -197,8 +195,7 @@ schema (OpenAI structured outputs), so model output never reaches SQL; per-stude
 %-----------LEADERSHIP-----------
 \section{Teaching \& Extracurriculars}
 \resumeItemListStart
-\resumeItem{Designed and presented the workshop \href{https://renfred.dev/pearson2026}{\textit{Why the Best Path Sometimes Goes Backwards}} at the Pearson Conference
-2026, teaching local optima through ``The Hiker in the Fog,'' a game I designed.}
+\resumeItem{Designed and presented the workshop \href{https://renfred.dev/pearson2026}{\textit{Why the Best Path Sometimes Goes Backwards}} at the Pearson Conference 2026.}
 \resumeItem{Taught STEM at Apt Scholars: named 2nd Best Teacher (Cowbellpedia STEM 2025); coached students to national finals.}
 \resumeItem{Run exam-prep sessions for classmates; volunteer with GDG on Campus UTM, GDG Toronto, TEDxUTM and UTMMCSS.}
 \resumeItemListEnd
