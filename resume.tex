@@ -97,8 +97,8 @@
 {Mississauga, ON}
 \resumeItemListStart
 \resumeItem{GPA 4.0 / 4.0; Dean's List (Year 1); Lester B. Pearson Scholarship; UTM Entrance Award.}
-\resumeItem{Coursework: Applied AI, Software Design, Theory of Computation; Winter 2027: Machine Learning, Algorithms, Systems Programming.}
-\resumeItem{Incoming independent study (CSC392, Winter 2027) with Prof. Lisa Zhang on sycophancy as an educational harm: measuring how often LLM tutors affirm students' wrong answers.}
+\resumeItem{Coursework: Applied AI, Software Design, Theory of Computation; Winter 2027: ML, Algorithms, Systems Programming.}
+\resumeItem{Incoming independent study (CSC392, Winter 2027) with Prof. Lisa Zhang on sycophancy in LLM tutors.}
 \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -114,8 +114,9 @@
 \resumeItem{Reduced grading time by 30\% in a live pilot at a secondary school by replacing its separate assessment tools with one
 system: exam creation, scanned scripts, grading, course analytics and per-student feedback in a single workflow.}
 \resumeItem{Launched a live pilot with 16 teachers and 122 students across 5 subjects in four months, building the full stack solo.}
-\resumeItem{Unified auth, courses, exam delivery and grading in one PostgreSQL data model with role-scoped staff views, and moved
-grading into async Redis-backed jobs across Dockerized services.}
+\resumeItem{Removed export-and-reconcile work by putting auth, courses, exam delivery and grading on one PostgreSQL data model,
+with a separate role and view for lecturers, TAs, heads of department and administrators.}
+\resumeItem{Kept the app responsive with async grading jobs and Redis caching; containerized every service with Docker.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -127,6 +128,7 @@ grading into async Redis-backed jobs across Dockerized services.}
 \resumeItem{Ran \href{https://smathskids.com}{smathskids.com} in production as its main engineer for 700+ active students, owning the full stack:
 student accounts, course content, assessments and the admin dashboards staff used to track progress.}
 \resumeItem{Cut manual administrative work by about 40\% with data pipelines that generate the reports staff built by hand.}
+\resumeItem{Designed the REST backend for grading, analytics and student tracking, so every dashboard reads the same student records.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -136,6 +138,8 @@ student accounts, course content, assessments and the admin dashboards staff use
 {Ogun State, Nigeria}
 \resumeItemListStart
 \resumeItem{Automated quiz generation, marking and reporting end to end with Python and Pandas, cutting turnaround by about 50\%.}
+\resumeItem{Built \href{https://mathsqueteers.com}{mathsqueteers.com} for its STEM programme: programme pages, a resources hub and online registration (PHP).}
+\resumeItem{Also taught STEM: named 2nd Best Teacher (Cowbellpedia STEM 2025); coached students to national finals.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -160,12 +164,9 @@ unseen misconceptions; shipping a live demo that logs tutors' picks from the top
 {Self-hosted deployment platform (PaaS) for my own projects}
 {Next.js, TypeScript, Docker, Caddy, BullMQ, Redis, PostgreSQL}
 \resumeItemListStart
-\resumeItem{Built a personal PaaS that hosts 8 of my sites: a git push fires a GitHub webhook, a BullMQ worker builds a
-commit-tagged image, and the app goes live at its own subdomain with automatic HTTPS via Caddy.}
-\resumeItem{Made deploys zero-downtime: each new container must pass a health check before Caddy switches traffic, so a failed build never takes
-down the live version, with one-click rollback that skips the rebuild.}
-\resumeItem{Cut hosting costs by about 70\% (\$60 to \$17/month) by moving 8 sites onto one hardened VPS (firewall, key-only SSH,
-fail2ban), with one-click Postgres and Redis on a private Docker network and backups to Cloudflare R2.}
+\resumeItem{Built a PaaS for 8 of my sites: each git push triggers a BullMQ image build and goes live at its own HTTPS subdomain.}
+\resumeItem{Made deploys zero-downtime: a new container must pass a health check before Caddy switches traffic; one-click rollback.}
+\resumeItem{Cut hosting costs by about 70\% (\$60 to \$17/month) by moving 8 sites onto one hardened VPS, with backups to R2.}
 \resumeItemListEnd
 \resumeSubheading
 {\href{https://ml.renfred.dev}{Neural Network Visualizer}}
@@ -173,10 +174,8 @@ fail2ban), with one-click Postgres and Redis on a private Docker network and bac
 {Interactive article showing what neural network layers compute, one number at a time}
 {JavaScript, HTML Canvas}
 \resumeItemListStart
-\resumeItem{Built six interactive chapters (perceptron, dense networks, convolution, pooling, RNNs, attention); click any neuron to see
-its weighted sum and bias with the real numbers, or follow one attention row from query--key scores through softmax.}
-\resumeItem{Convolution tab: draw on an image and watch a 3$\times$3 kernel fill the feature map step by step, with a dozen preset filters
-(Sobel, Laplacian), custom kernels, stride and padding, then run it on a 160$\times$160 upload and pool it down to 20$\times$20.}
+\resumeItem{Built six interactive chapters (perceptron to attention); click any neuron to see its real weighted sum and bias.}
+\resumeItem{Convolution tab: draw on an image and watch a 3$\times$3 kernel fill the feature map step by step, then pool it down.}
 \resumeItemListEnd
 \resumeSubheading
 {\href{https://uofthub.com}{uofthub}}
@@ -195,7 +194,6 @@ schema (OpenAI structured outputs), so model output never reaches SQL; per-stude
 \resumeItemListStart
 \resumeItem{Designed and presented the workshop \href{https://renfred.dev/pearson2026}{\textit{Why the Best Path Sometimes Goes Backwards}} at the Pearson Conference
 2026, teaching local optima through ``The Hiker in the Fog,'' a game I designed.}
-\resumeItem{Taught STEM at Apt Scholars: named 2nd Best Teacher (Cowbellpedia STEM 2025); coached students to national finals.}
 \resumeItem{Run exam-prep sessions for classmates; volunteer with GDG on Campus UTM, GDG Toronto, TEDxUTM and UTMMCSS.}
 \resumeItemListEnd
 
