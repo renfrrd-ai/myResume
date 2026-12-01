@@ -43,6 +43,9 @@
 [{\color{black}\titlerule[0.3pt]}\vspace{-7pt}]
 
 \pdfgentounicode=1
+\pdfinterwordspaceon
+% real space characters around separators so ATS parsers never fuse neighbours
+\newcommand{\sep}{\unskip\ \pdffakespace$\cdot$\pdffakespace\ \ignorespaces}
 \hypersetup{pdftitle={Renfred Alonge - Resume}, pdfauthor={Renfred Alonge}}
 
 %---------- CUSTOM COMMANDS ----------
@@ -80,10 +83,10 @@
 \begin{center}
 {\Huge \MakeUppercase{Renfred Alonge}} \\ \vspace{2pt}
 \small Software Engineer, Applied AI \\ \vspace{1pt}
-\small Mississauga, ON $\cdot$ +1 (647) 457-6660 $\cdot$
-\href{mailto:alongerenfred@gmail.com}{alongerenfred@gmail.com} $\cdot$
-\href{https://renfred.dev}{renfred.dev} $\cdot$
-\href{https://www.linkedin.com/in/renfred-ai/}{linkedin.com/in/renfred-ai} $\cdot$
+\small Mississauga, ON \sep +1 (647) 457-6660 \sep
+\href{mailto:alongerenfred@gmail.com}{alongerenfred@gmail.com} \sep
+\href{https://renfred.dev}{renfred.dev} \sep
+\href{https://www.linkedin.com/in/renfred-ai/}{linkedin.com/in/renfred-ai} \sep
 \href{https://github.com/renfrrd-ai}{github.com/renfrrd-ai}
 \end{center}
 \vspace{-6pt}
@@ -109,7 +112,7 @@
 \resumeSubheading
 {Founder \& Lead Engineer}
 {Apr. 2026 -- Present}
-{\href{https://penciil.com}{Penciil} $\cdot$ Assessment Platform for Schools}
+{\href{https://penciil.com}{Penciil} \sep Assessment Platform for Schools}
 {React.js, Node.js, PostgreSQL, Redis, Docker}
 \resumeItemListStart
 \resumeItem{Reduced grading time by 30\% in a live secondary-school pilot (16 teachers, 122 students, 5 subjects), built solo in four
@@ -122,7 +125,7 @@ with a separate role and view for lecturers, TAs, heads of department and admini
 \resumeSubheading
 {Full-Stack Software Engineer}
 {Jan. 2024 -- Jul. 2025}
-{SMATHS-Kids Initiative $\cdot$ Educational Platform}
+{SMATHS-Kids Initiative \sep Educational Platform}
 {Ogun State, Nigeria}
 \resumeItemListStart
 \resumeItem{Ran \href{https://smathskids.com}{smathskids.com} in production as its main engineer for 700+ active students, owning the full stack:
@@ -206,8 +209,8 @@ its weighted sum and bias with the real numbers, or follow one attention row fro
 \begin{itemize}[leftmargin=0.15in, label={}, topsep=2pt]
 \small
 \item{
-\textbf{Languages:} Python, JavaScript, TypeScript, Java, SQL, C $\cdot$ \textbf{Web:} React, Next.js, Node.js, Express, Fastify, FastAPI \\
-\textbf{Data \& Infra:} PostgreSQL, Redis, Docker, Caddy, Cloudflare R2, GitHub Actions, Linux $\cdot$ \textbf{AI/ML:} Scikit-learn, Pandas, NumPy
+\textbf{Languages:} Python, JavaScript, TypeScript, Java, SQL, C \sep \textbf{Web:} React, Next.js, Node.js, Express, Fastify, FastAPI \\
+\textbf{Data \& Infra:} PostgreSQL, Redis, Docker, Caddy, Cloudflare R2, GitHub Actions, Linux \sep \textbf{AI/ML:} Scikit-learn, Pandas, NumPy
 }
 \end{itemize}
 
