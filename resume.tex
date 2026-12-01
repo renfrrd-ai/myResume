@@ -170,7 +170,7 @@ unseen misconceptions; shipping a live demo that logs tutors' picks from the top
 commit-tagged image, and the app goes live at its own subdomain with automatic HTTPS via Caddy.}
 \resumeItem{Made deploys zero-downtime: each new container must pass a health check before Caddy switches traffic, so a failed build
 never takes down the live version, with one-click rollback that skips the rebuild.}
-\resumeItem{Hardened the VPS with an idempotent setup script: firewall on ports 22/80/443, key-only SSH, fail2ban, auto-updates.}
+\resumeItem{Built it with an AI coding agent connected over MCP to Google Stitch (UI design) and Discord (reports); hardened the VPS with an idempotent setup script: firewall, key-only SSH, fail2ban, auto-updates.}
 \resumeItem{Cut hosting costs by about 70\% (\$60 to \$17/month) by moving 8 sites from several providers onto one VPS, with one-click
 Postgres and Redis on a private Docker network, connection strings injected into linked apps and backups to Cloudflare R2.}
 \resumeItemListEnd
