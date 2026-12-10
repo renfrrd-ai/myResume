@@ -36,7 +36,7 @@
 \setlength{\tabcolsep}{0in}
 
 \titleformat{\section}
-{\vspace{-10pt}\raggedright\large}
+{\vspace{-10pt}\raggedright\fontsize{10}{12}\selectfont}
 {}
 {0em}
 {\MakeUppercase}
@@ -87,21 +87,17 @@
 \begin{center}
 {\Huge Renfred Alonge} \\ \vspace{-1pt}
 \small Software Engineer, Applied AI \\ \vspace{1pt}
-\small +1 (647) 457-6660 \sep
+\small 647-457-6660 \sep
 \href{mailto:alongerenfred@gmail.com}{alongerenfred@gmail.com} \sep
-\href{https://renfred.dev}{renfred.dev} \sep
 \href{https://www.linkedin.com/in/renfred-ai/}{linkedin.com/in/renfred-ai} \sep
-\href{https://github.com/renfrrd-ai}{github.com/renfrrd-ai}
+\href{https://github.com/renfrrd-ai}{github.com/renfrrd-ai} \sep
+\href{https://renfred.dev}{renfred.dev}
 \end{center}
 \vspace{-6pt}
 
 %-----------SUMMARY-----------
-\section{Summary of Qualifications}
-\resumeItemListStart
-\resumeItem{3+ years of software engineering in Python, JavaScript, TypeScript and Java, shipping platforms used by 700+ students.}
-\resumeItem{Strong CS fundamentals (algorithms, theory of computation, ML) and applied AI work in retrieval and ranking.}
-\resumeItem{Team lead with Agile and Scrum experience; applies software design principles and teaches peers.}
-\resumeItemListEnd
+\section{Summary}
+Software engineer focused on applied AI for education. Founded Penciil, an assessment platform whose pilot (16 teachers, 122 students) cut marking time 30\% and auto-matched 98.4\% of scanned booklets to students. Ran smathskids.com for 700+ students. Building Misconception Detector, a bi-encoder, FAISS and cross-encoder pipeline that diagnoses the misconception behind a wrong math answer, evaluated on MAP@25 and p95 latency.
 
 %-----------EDUCATION-----------
 \section{Education}
@@ -126,9 +122,10 @@
 {\href{https://penciil.com}{Penciil} \sep Assessment Platform for Schools \sep Stack: React.js, Node.js, PostgreSQL, Redis, Docker}
 {}
 \resumeItemListStart
-\resumeItem{Engineered an end-to-end assessment platform that unifies exam creation, scanned-script upload, grading, analytics and student feedback, cutting grading time by 30\% in a live pilot (16 teachers, 122 students, 5 subjects).}
-\resumeItem{Architected a single PostgreSQL data model for auth, courses, exam delivery and grading, with role-specific views for lecturers, TAs, heads of department and administrators, eliminating export-and-reconcile work.}
-\resumeItem{Implemented async grading jobs and Redis caching to keep grading fast under load, and containerized every service with Docker for repeatable deployment.}
+\resumeItem{Built the grading workflow, cutting marking time 30\% (10 to 7 min/script) in a pilot with 16 teachers and 122 students.}
+\resumeItem{Built Roll Call: barcode matching plus character recognition that reads each booklet's name and ID and scores it against the student database, leaving low-confidence cases to instructors; 120 of 122 pilot booklets (98.4\%) matched correctly.}
+\resumeItem{Removed database contention between background workers (PostgreSQL SKIP LOCKED): 500 booklets now compile in 25~s vs 178~s with 0 failures; load-tested at 100 concurrent lecturers, 0 server errors.}
+\resumeItem{Built a separate operator console (school provisioning, announcements, audit log) that calls the app one-way over HTTPS.}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -173,7 +170,7 @@
 \resumeItemListStart
 \resumeItem{Built a personal PaaS that hosts 8 of my sites: a git push fires a GitHub webhook, a BullMQ worker builds a commit-tagged image, and the app goes live at its own subdomain with automatic HTTPS via Caddy.}
 \resumeItem{Made deploys zero-downtime: each new container must pass a health check before Caddy switches traffic, with one-click rollback that skips the rebuild; hardened the VPS (firewall, key-only SSH, fail2ban).}
-\resumeItem{Cut hosting costs by about 70\% (\$60 to \$17/month) by moving 8 sites onto one VPS with one-click Postgres and Redis and backups to Cloudflare R2; built with an AI coding agent over MCP (Google Stitch, Discord).}
+\resumeItem{Cut hosting costs about 70\% (\$60 to \$17/month) by moving 8 sites onto one VPS with Postgres, Redis and R2 backups.}
 \resumeItemListEnd
 \resumeSubheading
 {\href{https://ml.renfred.dev}{Neural Network Visualizer}}
@@ -200,7 +197,7 @@
 \small
 \item{
 \textbf{Languages:} Python, JavaScript, TypeScript, Java, SQL, C, C++, LaTeX \\
-\textbf{Frameworks \& Infrastructure:} React, Next.js, Node.js, Express, Fastify, FastAPI, PostgreSQL, Redis, Docker, Caddy, Cloudflare R2, Linux \\
+\textbf{Frameworks \& Infrastructure:} React, Next.js, Node.js, Express, FastAPI, PostgreSQL, Redis, Docker, AWS, Caddy, Cloudflare R2, Linux \\
 \textbf{AI/ML \& Agents:} PyTorch, Keras, Scikit-learn, Pandas, FAISS, RAG, CNNs, LLM Prompting, Model Evaluation, MCP, Claude
 }
 \end{itemize}
