@@ -24,11 +24,11 @@
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
-\addtolength{\oddsidemargin}{-0.6in}
-\addtolength{\evensidemargin}{-0.6in}
-\addtolength{\textwidth}{1.2in}
-\addtolength{\topmargin}{-.95in}
-\addtolength{\textheight}{1.75in}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\topmargin}{-.85in}
+\addtolength{\textheight}{1.55in}
 
 \urlstyle{same}
 \raggedbottom
@@ -56,7 +56,7 @@
 \newcommand{\resumeSubheading}[4]{
 \vspace{-3pt}\item
 \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
-\textbf{#1} & #2 \\
+\textbf{#1} & {\small #2} \\
 \textit{\small #3} & \textit{\small #4} \\
 \end{tabular*}\vspace{-8pt}
 }
@@ -81,12 +81,14 @@
 \end{itemize}\vspace{-8pt}
 }
 
+\renewcommand{\normalsize}{\fontsize{10.5}{12.6}\selectfont}
 \begin{document}
+\normalsize
 
 %----------HEADING----------
 \begin{center}
 {\Huge Renfred Alonge} \\ \vspace{-1pt}
-\small Software Engineer, Applied AI \\ \vspace{1pt}
+\small Software Engineer | Applied AI and Machine Learning \\ \vspace{1pt}
 \small 647-457-6660 \sep
 \href{mailto:alongerenfred@gmail.com}{alongerenfred@gmail.com} \sep
 \href{https://www.linkedin.com/in/renfred-ai/}{linkedin.com/in/renfred-ai} \sep
@@ -97,18 +99,18 @@
 
 %-----------SUMMARY-----------
 \section{Summary}
-Software engineer focused on applied AI for education. Founded Penciil, an assessment platform whose pilot (16 teachers, 122 students) cut marking time 30\% and auto-matched 98.4\% of scanned booklets to students. Ran smathskids.com for 700+ students. Building Misconception Detector, a bi-encoder, FAISS and cross-encoder pipeline that diagnoses the misconception behind a wrong math answer, evaluated on MAP@25 and p95 latency.
+Software engineer who ships products, from full-stack platforms to machine learning systems. Founded Penciil and led a team of 4 through a school pilot that cut marking time 30\%. Built Prism, which groups student answers with vision-language models, and now building Misconception Detector, a retrieve-and-rerank pipeline for math errors.
 
 %-----------EDUCATION-----------
 \section{Education}
 \resumeSubHeadingListStart
 \resumeSubheading
 {University of Toronto Mississauga}
-{Sep. 2025 -- Jun. 2029 (expected)}
+{Sep 2025 - Jun 2029 (expected)}
 {Honours Bachelor of Science, Computer Science and Mathematics}
 {}
 \resumeItemListStart
-\resumeItem{GPA 4.0 / 4.0; Dean's List (Year 1); Lester B. Pearson Scholarship; UTM Entrance Award.}
+\resumeItem{GPA 4.0 / 4.0; Dean\textquotesingle{}s List; Lester B. Pearson Scholarship; UTM Entrance Award.}
 \resumeItem{Incoming independent study (CSC392, Winter 2027) with Prof. Lisa Zhang on sycophancy in LLM tutors.}
 \resumeItemListEnd
 \resumeSubHeadingListEnd
@@ -118,35 +120,35 @@ Software engineer focused on applied AI for education. Founded Penciil, an asses
 \resumeSubHeadingListStart
 \resumeSubheading
 {Founder \& Lead Engineer}
-{Apr. 2026 -- Present}
-{Penciil \sep Assessment Platform for Schools}
+{Apr 2026 - Present}
+{Penciil}
 {}
 \resumeItemListStart
-\resumeItem{Built the grading workflow, cutting marking time 30\% (10 to 7 min/script) in a pilot with 16 teachers and 122 students.}
-\resumeItem{Built Roll Call: barcode matching plus character recognition that reads each booklet's name and ID and scores it against the student database, leaving low-confidence cases to instructors; 120 of 122 pilot booklets (98.4\%) matched correctly.}
+\resumeItem{Led a team of 4 building Penciil, the assessment platform a school grades exams on, from MVP to school pilot.}
+\resumeItem{Built the grading workflow, cutting marking time 30\% (10 to 7 min/script) in a 16-teacher, 122-student pilot.}
+\resumeItem{Built Prism, a response-grouping pipeline: a pretrained vision-language model transcribes scanned answers to text or LaTeX, then SymPy (math) and sentence embeddings with HDBSCAN (text) group matching answers so a lecturer grades each group once; low-confidence ones go to human review.}
+\resumeItem{Built Roll Call, which reads each booklet\textquotesingle{}s barcode, name and ID and matches it to the student database, flagging low-confidence cases for instructors; 120 of 122 pilot booklets (98.4\%) matched.}
 \resumeItem{Removed database contention between background workers (PostgreSQL SKIP LOCKED): 500 booklets now compile in 25~s vs 178~s with 0 failures; load-tested at 100 concurrent lecturers, 0 server errors.}
-\resumeItem{Built a separate operator console (school provisioning, announcements, audit log) that calls the app one-way over HTTPS.}
-\resumeTech{React.js, Node.js, PostgreSQL, Redis, Docker}
 \resumeItemListEnd
 
 \resumeSubheading
 {Full-Stack Software Engineer}
-{Jan. 2024 -- Jul. 2025}
-{SMATHS-Kids Initiative \sep Educational Platform}
+{Jan 2024 - Jul 2025}
+{SMATHS-Kids Initiative}
 {}
 \resumeItemListStart
 \resumeItem{Ran \href{https://smathskids.com}{smathskids.com} in production as its main engineer for 700+ active students, owning the full stack: student accounts, course content, assessments and the admin dashboards staff used to track progress.}
 \resumeItem{Cut manual administrative work by about 40\% with data pipelines that generate the reports staff built by hand.}
-\resumeItem{Designed the REST backend for grading, analytics and student tracking, so every dashboard reads the same student records.}
+\resumeItem{Designed the REST backend for grading, analytics and student tracking behind every dashboard.}
 \resumeItemListEnd
 
 \resumeSubheading
 {Software Engineer \& Automation Developer (Part-time)}
-{Jan. 2023 -- Jul. 2025}
+{Jan 2023 - Jul 2025}
 {Apt Scholars Universal College}
 {}
 \resumeItemListStart
-\resumeItem{Automated quiz generation, marking and reporting end to end with Python and Pandas, cutting turnaround by about 50\%; built and maintained \href{https://mathsqueteers.com}{mathsqueteers.com} for Apt Scholars' STEM programme.}
+\resumeItem{Automated quiz generation, marking and reporting end to end with Python and Pandas, cutting turnaround by about 50\%; built and maintained \href{https://mathsqueteers.com}{mathsqueteers.com} for Apt Scholars\textquotesingle{} STEM programme.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -156,30 +158,22 @@ Software engineer focused on applied AI for education. Founded Penciil, an asses
 \resumeSubHeadingListStart
 \resumeSubheading
 {Misconception Detector}
-{Dec. 2026 -- Present}
+{Dec 2026 - Present}
 {Diagnoses the misconception behind a wrong answer \sep Stack: PyTorch, sentence-transformers, FAISS, FastAPI, ONNX}
 {}
 \resumeItemListStart
-\resumeItem{Building a two-stage ranker over Eedi's teacher-labeled misconception catalog: a bge-small bi-encoder fine-tuned with mined hard negatives retrieves the top 50 from FAISS and a cross-encoder reranks them; an LLM writes the explanation only.}
-\resumeItem{Evaluating every config with one reproducible harness (MAP@25, p95 latency, cost per 1k queries) on question-level splits and unseen misconceptions; shipping a live demo that logs tutors' picks from the top 5 as new training pairs.}
+\resumeItem{Building a two-stage ranker over Eedi\textquotesingle{}s teacher-labeled misconception catalog: a bge-small bi-encoder fine-tuned on mined hard negatives retrieves the top 50 from FAISS, a cross-encoder reranks, and an LLM writes the explanation.}
+\resumeItem{Evaluating every config with one reproducible harness (MAP@25, p95 latency, cost per 1k queries) on question-level splits and unseen misconceptions; shipping a live demo that logs tutors\textquotesingle{} picks from the top 5 as new training pairs.}
 \resumeItemListEnd
 \resumeSubheading
 {\href{https://unstakd.com}{Unstakd}}
-{Aug. 2026 -- Present}
+{Aug 2026 - Present}
 {Self-hosted deployment platform (PaaS) \sep Stack: Next.js, TypeScript, Docker, Caddy, BullMQ, Redis, PostgreSQL}
 {}
 \resumeItemListStart
 \resumeItem{Built a personal PaaS that hosts 8 of my sites: a git push fires a GitHub webhook, a BullMQ worker builds a commit-tagged image, and the app goes live at its own subdomain with automatic HTTPS via Caddy.}
 \resumeItem{Made deploys zero-downtime: each new container must pass a health check before Caddy switches traffic, with one-click rollback that skips the rebuild; hardened the VPS (firewall, key-only SSH, fail2ban).}
-\resumeItem{Cut hosting costs about 70\% (\$60 to \$17/month) by moving 8 sites onto one VPS with Postgres, Redis and R2 backups.}
-\resumeItemListEnd
-\resumeSubheading
-{\href{https://ml.renfred.dev}{Neural Network Visualizer}}
-{Oct. 2026}
-{Interactive article showing what neural network layers compute \sep Stack: JavaScript, HTML Canvas}
-{}
-\resumeItemListStart
-\resumeItem{Built six interactive chapters (perceptron, dense networks, convolution, pooling, RNNs, attention): click any neuron to see its weighted sum and bias, watch a 3$\times$3 kernel fill a feature map, or follow one attention row.}
+\resumeItem{Cut hosting costs about 70\% (\$60 to \$17/month) by moving 8 sites onto one VPS with R2 backups.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -187,9 +181,10 @@ Software engineer focused on applied AI for education. Founded Penciil, an asses
 %-----------LEADERSHIP-----------
 \section{Leadership Experience}
 \resumeItemListStart
-\resumeItem{Designed and presented the workshop \href{https://renfred.dev/pearson2026}{\textit{Why the Best Path Sometimes Goes Backwards}} at the Pearson Conference 2026.}
-\resumeItem{Taught STEM at Apt Scholars: named 2nd Best Teacher (Cowbellpedia STEM 2025); coached students to national finals.}
-\resumeItem{Tech Lead at GDG UTM; run exam-prep sessions for classmates; volunteer with GDG Toronto, TEDxUTM and UTMMCSS.}
+\resumeItem{Presented the workshop \href{https://renfred.dev/pearson2026}{\textit{Why the Best Path Sometimes Goes Backwards}} at the Pearson Conference 2026.}
+\resumeItem{Taught STEM at Apt Scholars: 2nd Best Teacher (Cowbellpedia STEM 2025); coached students to national finals.}
+\resumeItem{Built an interactive neural network explainer, from perceptrons to attention, at \href{https://ml.renfred.dev}{ml.renfred.dev}.}
+\resumeItem{Tech Lead at GDG UTM; exam-prep sessions for classmates; volunteer at GDG Toronto, TEDxUTM, UTMMCSS.}
 \resumeItemListEnd
 
 %-----------SKILLS-----------
