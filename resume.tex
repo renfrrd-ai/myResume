@@ -35,11 +35,12 @@
 \raggedright
 \setlength{\tabcolsep}{0in}
 
+\newcommand{\secfmt}[1]{\MakeUppercase{#1}\pdffakespace}
 \titleformat{\section}
 {\vspace{-10pt}\raggedright\fontsize{10}{12}\selectfont}
 {}
 {0em}
-{\MakeUppercase}
+{\secfmt}
 [{\color{black}\titlerule[0.3pt]}\vspace{-7pt}]
 
 \pdfgentounicode=1
@@ -56,8 +57,8 @@
 \newcommand{\resumeSubheading}[4]{
 \vspace{-3pt}\item
 \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
-\textbf{#1} & {\small #2} \\
-\textit{\small #3} & \textit{\small #4} \\
+\textbf{#1}\pdffakespace & {\small #2}\pdffakespace \\
+\textit{\small #3}\pdffakespace & \textit{\small #4}\pdffakespace \\
 \end{tabular*}\vspace{-8pt}
 }
 
@@ -87,19 +88,19 @@
 
 %----------HEADING----------
 \begin{center}
-{\Huge Renfred Alonge} \\ \vspace{-1pt}
-\small Software Engineer | Applied AI and Machine Learning \\ \vspace{1pt}
+{\Huge Renfred Alonge}\pdffakespace \\ \vspace{-1pt}
+\small Software Engineer | Applied AI and Machine Learning\pdffakespace \\ \vspace{1pt}
 \small 647-457-6660 \sep
 \href{mailto:alongerenfred@gmail.com}{alongerenfred@gmail.com} \sep
 \href{https://www.linkedin.com/in/renfred-ai/}{linkedin.com/in/renfred-ai} \sep
 \href{https://github.com/renfrrd-ai}{github.com/renfrrd-ai} \sep
-\href{https://renfred.dev}{renfred.dev}
+\href{https://renfred.dev}{renfred.dev}\pdffakespace
 \end{center}
 \vspace{-6pt}
 
 %-----------SUMMARY-----------
 \section{Summary}
-Software engineer who ships products, from full-stack platforms to machine learning systems. Founded Penciil and led a team of 4 through a school pilot that cut marking time 30\%. Built Prism, which groups student answers with vision-language models, and now building Misconception Detector, a retrieve-and-rerank pipeline for math errors.
+Software\pdffakespace\ engineer\pdffakespace\ who\pdffakespace\ ships\pdffakespace\ products,\pdffakespace\ from\pdffakespace\ full-stack\pdffakespace\ platforms\pdffakespace\ to\pdffakespace\ machine\pdffakespace\ learning\pdffakespace\ systems.\pdffakespace\ Founded\pdffakespace\ Penciil\pdffakespace\ and\pdffakespace\ led\pdffakespace\ a\pdffakespace\ team\pdffakespace\ of\pdffakespace\ 4\pdffakespace\ through\pdffakespace\ a\pdffakespace\ school\pdffakespace\ pilot\pdffakespace\ that\pdffakespace\ cut\pdffakespace\ marking\pdffakespace\ time\pdffakespace\ 30\%.\pdffakespace\ Built\pdffakespace\ Prism,\pdffakespace\ which\pdffakespace\ groups\pdffakespace\ student\pdffakespace\ answers\pdffakespace\ with\pdffakespace\ vision-language\pdffakespace\ models,\pdffakespace\ and\pdffakespace\ now\pdffakespace\ building\pdffakespace\ Misconception\pdffakespace\ Detector,\pdffakespace\ a\pdffakespace\ retrieve-and-rerank\pdffakespace\ pipeline\pdffakespace\ for\pdffakespace\ math\pdffakespace\ errors.\pdffakespace
 
 %-----------EDUCATION-----------
 \section{Education}
@@ -110,8 +111,8 @@ Software engineer who ships products, from full-stack platforms to machine learn
 {Honours Bachelor of Science, Computer Science and Mathematics}
 {}
 \resumeItemListStart
-\resumeItem{GPA 4.0 / 4.0; Dean\textquotesingle{}s List; Lester B. Pearson Scholarship; UTM Entrance Award.}
-\resumeItem{Incoming independent study (CSC392, Winter 2027) with Prof. Lisa Zhang on sycophancy in LLM tutors.}
+\resumeItem{GPA\pdffakespace\ 4.0\pdffakespace\ /\pdffakespace\ 4.0;\pdffakespace\ Dean\textquotesingle{}s\pdffakespace\ List;\pdffakespace\ Lester\pdffakespace\ B.\pdffakespace\ Pearson\pdffakespace\ Scholarship;\pdffakespace\ UTM\pdffakespace\ Entrance\pdffakespace\ Award.\pdffakespace}
+\resumeItem{Incoming\pdffakespace\ independent\pdffakespace\ study\pdffakespace\ (CSC392,\pdffakespace\ Winter\pdffakespace\ 2027)\pdffakespace\ with\pdffakespace\ Prof.\pdffakespace\ Lisa\pdffakespace\ Zhang\pdffakespace\ on\pdffakespace\ sycophancy\pdffakespace\ in\pdffakespace\ LLM\pdffakespace\ tutors.\pdffakespace}
 \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -124,11 +125,11 @@ Software engineer who ships products, from full-stack platforms to machine learn
 {Penciil}
 {}
 \resumeItemListStart
-\resumeItem{Led a team of 4 building Penciil, the assessment platform a school grades exams on, from MVP to school pilot.}
-\resumeItem{Built the grading workflow, cutting marking time 30\% (10 to 7 min/script) in a 16-teacher, 122-student pilot.}
-\resumeItem{Built Prism, a response-grouping pipeline: a pretrained vision-language model transcribes scanned answers to text or LaTeX, then SymPy (math) and sentence embeddings with HDBSCAN (text) group matching answers so a lecturer grades each group once; low-confidence ones go to human review.}
-\resumeItem{Built Roll Call, which reads each booklet\textquotesingle{}s barcode, name and ID and matches it to the student database, flagging low-confidence cases for instructors; 120 of 122 pilot booklets (98.4\%) matched.}
-\resumeItem{Removed database contention between background workers (PostgreSQL SKIP LOCKED): 500 booklets now compile in 25~s vs 178~s with 0 failures; load-tested at 100 concurrent lecturers, 0 server errors.}
+\resumeItem{Led\pdffakespace\ a\pdffakespace\ team\pdffakespace\ of\pdffakespace\ 4\pdffakespace\ building\pdffakespace\ Penciil,\pdffakespace\ the\pdffakespace\ assessment\pdffakespace\ platform\pdffakespace\ a\pdffakespace\ school\pdffakespace\ grades\pdffakespace\ exams\pdffakespace\ on,\pdffakespace\ from\pdffakespace\ MVP\pdffakespace\ to\pdffakespace\ school\pdffakespace\ pilot.\pdffakespace}
+\resumeItem{Built\pdffakespace\ the\pdffakespace\ grading\pdffakespace\ workflow,\pdffakespace\ cutting\pdffakespace\ marking\pdffakespace\ time\pdffakespace\ 30\%\pdffakespace\ (10\pdffakespace\ to\pdffakespace\ 7\pdffakespace\ min/script)\pdffakespace\ in\pdffakespace\ a\pdffakespace\ 16-teacher,\pdffakespace\ 122-student\pdffakespace\ pilot.\pdffakespace}
+\resumeItem{Built\pdffakespace\ Prism,\pdffakespace\ a\pdffakespace\ response-grouping\pdffakespace\ pipeline:\pdffakespace\ a\pdffakespace\ pretrained\pdffakespace\ vision-language\pdffakespace\ model\pdffakespace\ transcribes\pdffakespace\ scanned\pdffakespace\ answers\pdffakespace\ to\pdffakespace\ text\pdffakespace\ or\pdffakespace\ LaTeX,\pdffakespace\ then\pdffakespace\ SymPy\pdffakespace\ (math)\pdffakespace\ and\pdffakespace\ sentence\pdffakespace\ embeddings\pdffakespace\ with\pdffakespace\ HDBSCAN\pdffakespace\ (text)\pdffakespace\ group\pdffakespace\ matching\pdffakespace\ answers\pdffakespace\ so\pdffakespace\ a\pdffakespace\ lecturer\pdffakespace\ grades\pdffakespace\ each\pdffakespace\ group\pdffakespace\ once;\pdffakespace\ low-confidence\pdffakespace\ ones\pdffakespace\ go\pdffakespace\ to\pdffakespace\ human\pdffakespace\ review.\pdffakespace}
+\resumeItem{Built\pdffakespace\ Roll\pdffakespace\ Call,\pdffakespace\ which\pdffakespace\ reads\pdffakespace\ each\pdffakespace\ booklet\textquotesingle{}s\pdffakespace\ barcode,\pdffakespace\ name\pdffakespace\ and\pdffakespace\ ID\pdffakespace\ and\pdffakespace\ matches\pdffakespace\ it\pdffakespace\ to\pdffakespace\ the\pdffakespace\ student\pdffakespace\ database,\pdffakespace\ flagging\pdffakespace\ low-confidence\pdffakespace\ cases\pdffakespace\ for\pdffakespace\ instructors;\pdffakespace\ 120\pdffakespace\ of\pdffakespace\ 122\pdffakespace\ pilot\pdffakespace\ booklets\pdffakespace\ (98.4\%)\pdffakespace\ matched.\pdffakespace}
+\resumeItem{Removed\pdffakespace\ database\pdffakespace\ contention\pdffakespace\ between\pdffakespace\ background\pdffakespace\ workers\pdffakespace\ (PostgreSQL\pdffakespace\ SKIP\pdffakespace\ LOCKED):\pdffakespace\ 500\pdffakespace\ booklets\pdffakespace\ now\pdffakespace\ compile\pdffakespace\ in\pdffakespace\ 25~s\pdffakespace\ vs\pdffakespace\ 178~s\pdffakespace\ with\pdffakespace\ 0\pdffakespace\ failures;\pdffakespace\ load-tested\pdffakespace\ at\pdffakespace\ 100\pdffakespace\ concurrent\pdffakespace\ lecturers,\pdffakespace\ 0\pdffakespace\ server\pdffakespace\ errors.\pdffakespace}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -137,9 +138,9 @@ Software engineer who ships products, from full-stack platforms to machine learn
 {SMATHS-Kids Initiative}
 {}
 \resumeItemListStart
-\resumeItem{Ran \href{https://smathskids.com}{smathskids.com} in production as its main engineer for 700+ active students, owning the full stack: student accounts, course content, assessments and the admin dashboards staff used to track progress.}
-\resumeItem{Cut manual administrative work by about 40\% with data pipelines that generate the reports staff built by hand.}
-\resumeItem{Designed the REST backend for grading, analytics and student tracking behind every dashboard.}
+\resumeItem{Ran\pdffakespace\ \href{https://smathskids.com}{smathskids.com}\pdffakespace\ in\pdffakespace\ production\pdffakespace\ as\pdffakespace\ its\pdffakespace\ main\pdffakespace\ engineer\pdffakespace\ for\pdffakespace\ 700+\pdffakespace\ active\pdffakespace\ students,\pdffakespace\ owning\pdffakespace\ the\pdffakespace\ full\pdffakespace\ stack:\pdffakespace\ student\pdffakespace\ accounts,\pdffakespace\ course\pdffakespace\ content,\pdffakespace\ assessments\pdffakespace\ and\pdffakespace\ the\pdffakespace\ admin\pdffakespace\ dashboards\pdffakespace\ staff\pdffakespace\ used\pdffakespace\ to\pdffakespace\ track\pdffakespace\ progress.\pdffakespace}
+\resumeItem{Cut\pdffakespace\ manual\pdffakespace\ administrative\pdffakespace\ work\pdffakespace\ by\pdffakespace\ about\pdffakespace\ 40\%\pdffakespace\ with\pdffakespace\ data\pdffakespace\ pipelines\pdffakespace\ that\pdffakespace\ generate\pdffakespace\ the\pdffakespace\ reports\pdffakespace\ staff\pdffakespace\ built\pdffakespace\ by\pdffakespace\ hand.\pdffakespace}
+\resumeItem{Designed\pdffakespace\ the\pdffakespace\ REST\pdffakespace\ backend\pdffakespace\ for\pdffakespace\ grading,\pdffakespace\ analytics\pdffakespace\ and\pdffakespace\ student\pdffakespace\ tracking\pdffakespace\ behind\pdffakespace\ every\pdffakespace\ dashboard.\pdffakespace}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -148,7 +149,7 @@ Software engineer who ships products, from full-stack platforms to machine learn
 {Apt Scholars Universal College}
 {}
 \resumeItemListStart
-\resumeItem{Automated quiz generation, marking and reporting end to end with Python and Pandas, cutting turnaround by about 50\%; built and maintained \href{https://mathsqueteers.com}{mathsqueteers.com} for Apt Scholars\textquotesingle{} STEM programme.}
+\resumeItem{Automated\pdffakespace\ quiz\pdffakespace\ generation,\pdffakespace\ marking\pdffakespace\ and\pdffakespace\ reporting\pdffakespace\ end\pdffakespace\ to\pdffakespace\ end\pdffakespace\ with\pdffakespace\ Python\pdffakespace\ and\pdffakespace\ Pandas,\pdffakespace\ cutting\pdffakespace\ turnaround\pdffakespace\ by\pdffakespace\ about\pdffakespace\ 50\%;\pdffakespace\ built\pdffakespace\ and\pdffakespace\ maintained\pdffakespace\ \href{https://mathsqueteers.com}{mathsqueteers.com}\pdffakespace\ for\pdffakespace\ Apt\pdffakespace\ Scholars\textquotesingle{}\pdffakespace\ STEM\pdffakespace\ programme.\pdffakespace}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -162,8 +163,8 @@ Software engineer who ships products, from full-stack platforms to machine learn
 {Diagnoses the misconception behind a wrong answer \sep Stack: PyTorch, sentence-transformers, FAISS, FastAPI, ONNX}
 {}
 \resumeItemListStart
-\resumeItem{Building a two-stage ranker over Eedi\textquotesingle{}s teacher-labeled misconception catalog: a bge-small bi-encoder fine-tuned on mined hard negatives retrieves the top 50 from FAISS, a cross-encoder reranks, and an LLM writes the explanation.}
-\resumeItem{Evaluating every config with one reproducible harness (MAP@25, p95 latency, cost per 1k queries) on question-level splits and unseen misconceptions; shipping a live demo that logs tutors\textquotesingle{} picks from the top 5 as new training pairs.}
+\resumeItem{Building\pdffakespace\ a\pdffakespace\ two-stage\pdffakespace\ ranker\pdffakespace\ over\pdffakespace\ Eedi\textquotesingle{}s\pdffakespace\ teacher-labeled\pdffakespace\ misconception\pdffakespace\ catalog:\pdffakespace\ a\pdffakespace\ bge-small\pdffakespace\ bi-encoder\pdffakespace\ fine-tuned\pdffakespace\ on\pdffakespace\ mined\pdffakespace\ hard\pdffakespace\ negatives\pdffakespace\ retrieves\pdffakespace\ the\pdffakespace\ top\pdffakespace\ 50\pdffakespace\ from\pdffakespace\ FAISS,\pdffakespace\ a\pdffakespace\ cross-encoder\pdffakespace\ reranks,\pdffakespace\ and\pdffakespace\ an\pdffakespace\ LLM\pdffakespace\ writes\pdffakespace\ the\pdffakespace\ explanation.\pdffakespace}
+\resumeItem{Evaluating\pdffakespace\ every\pdffakespace\ config\pdffakespace\ with\pdffakespace\ one\pdffakespace\ reproducible\pdffakespace\ harness\pdffakespace\ (MAP@25,\pdffakespace\ p95\pdffakespace\ latency,\pdffakespace\ cost\pdffakespace\ per\pdffakespace\ 1k\pdffakespace\ queries)\pdffakespace\ on\pdffakespace\ question-level\pdffakespace\ splits\pdffakespace\ and\pdffakespace\ unseen\pdffakespace\ misconceptions;\pdffakespace\ shipping\pdffakespace\ a\pdffakespace\ live\pdffakespace\ demo\pdffakespace\ that\pdffakespace\ logs\pdffakespace\ tutors\textquotesingle{}\pdffakespace\ picks\pdffakespace\ from\pdffakespace\ the\pdffakespace\ top\pdffakespace\ 5\pdffakespace\ as\pdffakespace\ new\pdffakespace\ training\pdffakespace\ pairs.\pdffakespace}
 \resumeItemListEnd
 \resumeSubheading
 {\href{https://unstakd.com}{Unstakd}}
@@ -171,9 +172,9 @@ Software engineer who ships products, from full-stack platforms to machine learn
 {Self-hosted deployment platform (PaaS) \sep Stack: Next.js, TypeScript, Docker, Caddy, BullMQ, Redis, PostgreSQL}
 {}
 \resumeItemListStart
-\resumeItem{Built a personal PaaS that hosts 8 of my sites: a git push fires a GitHub webhook, a BullMQ worker builds a commit-tagged image, and the app goes live at its own subdomain with automatic HTTPS via Caddy.}
-\resumeItem{Made deploys zero-downtime: each new container must pass a health check before Caddy switches traffic, with one-click rollback that skips the rebuild; hardened the VPS (firewall, key-only SSH, fail2ban).}
-\resumeItem{Cut hosting costs about 70\% (\$60 to \$17/month) by moving 8 sites onto one VPS with R2 backups.}
+\resumeItem{Built\pdffakespace\ a\pdffakespace\ personal\pdffakespace\ PaaS\pdffakespace\ that\pdffakespace\ hosts\pdffakespace\ 8\pdffakespace\ of\pdffakespace\ my\pdffakespace\ sites:\pdffakespace\ a\pdffakespace\ git\pdffakespace\ push\pdffakespace\ fires\pdffakespace\ a\pdffakespace\ GitHub\pdffakespace\ webhook,\pdffakespace\ a\pdffakespace\ BullMQ\pdffakespace\ worker\pdffakespace\ builds\pdffakespace\ a\pdffakespace\ commit-tagged\pdffakespace\ image,\pdffakespace\ and\pdffakespace\ the\pdffakespace\ app\pdffakespace\ goes\pdffakespace\ live\pdffakespace\ at\pdffakespace\ its\pdffakespace\ own\pdffakespace\ subdomain\pdffakespace\ with\pdffakespace\ automatic\pdffakespace\ HTTPS\pdffakespace\ via\pdffakespace\ Caddy.\pdffakespace}
+\resumeItem{Made\pdffakespace\ deploys\pdffakespace\ zero-downtime:\pdffakespace\ each\pdffakespace\ new\pdffakespace\ container\pdffakespace\ must\pdffakespace\ pass\pdffakespace\ a\pdffakespace\ health\pdffakespace\ check\pdffakespace\ before\pdffakespace\ Caddy\pdffakespace\ switches\pdffakespace\ traffic,\pdffakespace\ with\pdffakespace\ one-click\pdffakespace\ rollback\pdffakespace\ that\pdffakespace\ skips\pdffakespace\ the\pdffakespace\ rebuild;\pdffakespace\ hardened\pdffakespace\ the\pdffakespace\ VPS\pdffakespace\ (firewall,\pdffakespace\ key-only\pdffakespace\ SSH,\pdffakespace\ fail2ban).\pdffakespace}
+\resumeItem{Cut\pdffakespace\ hosting\pdffakespace\ costs\pdffakespace\ about\pdffakespace\ 70\%\pdffakespace\ (\$60\pdffakespace\ to\pdffakespace\ \$17/month)\pdffakespace\ by\pdffakespace\ moving\pdffakespace\ 8\pdffakespace\ sites\pdffakespace\ onto\pdffakespace\ one\pdffakespace\ VPS\pdffakespace\ with\pdffakespace\ R2\pdffakespace\ backups.\pdffakespace}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -181,10 +182,10 @@ Software engineer who ships products, from full-stack platforms to machine learn
 %-----------LEADERSHIP-----------
 \section{Leadership Experience}
 \resumeItemListStart
-\resumeItem{Presented the workshop \href{https://renfred.dev/pearson2026}{\textit{Why the Best Path Sometimes Goes Backwards}} at the Pearson Conference 2026.}
-\resumeItem{Taught STEM at Apt Scholars: 2nd Best Teacher (Cowbellpedia STEM 2025); coached students to national finals.}
-\resumeItem{Built an interactive neural network explainer, from perceptrons to attention, at \href{https://ml.renfred.dev}{ml.renfred.dev}.}
-\resumeItem{Tech Lead at GDG UTM; exam-prep sessions for classmates; volunteer at GDG Toronto, TEDxUTM, UTMMCSS.}
+\resumeItem{Presented\pdffakespace\ the\pdffakespace\ workshop\pdffakespace\ \href{https://renfred.dev/pearson2026}{\textit{Why\pdffakespace\ the\pdffakespace\ Best\pdffakespace\ Path\pdffakespace\ Sometimes\pdffakespace\ Goes\pdffakespace\ Backwards}}\pdffakespace\ at\pdffakespace\ the\pdffakespace\ Pearson\pdffakespace\ Conference\pdffakespace\ 2026.\pdffakespace}
+\resumeItem{Taught\pdffakespace\ STEM\pdffakespace\ at\pdffakespace\ Apt\pdffakespace\ Scholars:\pdffakespace\ 2nd\pdffakespace\ Best\pdffakespace\ Teacher\pdffakespace\ (Cowbellpedia\pdffakespace\ STEM\pdffakespace\ 2025);\pdffakespace\ coached\pdffakespace\ students\pdffakespace\ to\pdffakespace\ national\pdffakespace\ finals.\pdffakespace}
+\resumeItem{Built\pdffakespace\ an\pdffakespace\ interactive\pdffakespace\ neural\pdffakespace\ network\pdffakespace\ explainer,\pdffakespace\ from\pdffakespace\ perceptrons\pdffakespace\ to\pdffakespace\ attention,\pdffakespace\ at\pdffakespace\ \href{https://ml.renfred.dev}{ml.renfred.dev}.\pdffakespace}
+\resumeItem{Tech\pdffakespace\ Lead\pdffakespace\ at\pdffakespace\ GDG\pdffakespace\ UTM;\pdffakespace\ exam-prep\pdffakespace\ sessions\pdffakespace\ for\pdffakespace\ classmates;\pdffakespace\ volunteer\pdffakespace\ at\pdffakespace\ GDG\pdffakespace\ Toronto,\pdffakespace\ TEDxUTM,\pdffakespace\ UTMMCSS.\pdffakespace}
 \resumeItemListEnd
 
 %-----------SKILLS-----------
@@ -192,9 +193,9 @@ Software engineer who ships products, from full-stack platforms to machine learn
 \begin{itemize}[leftmargin=0.15in, label={}, topsep=2pt]
 \small
 \item{
-\textbf{Languages:} Python, JavaScript, TypeScript, Java, SQL, C, C++, LaTeX \\
-\textbf{Frameworks \& Infrastructure:} React, Next.js, Node.js, Express, FastAPI, PostgreSQL, Redis, Docker, AWS, Caddy, Cloudflare R2, Linux \\
-\textbf{AI/ML \& Agents:} PyTorch, Keras, Scikit-learn, Pandas, FAISS, RAG, CNNs, LLM Prompting, Model Evaluation, MCP, Claude
+\textbf{Languages:}\pdffakespace\ Python, JavaScript, TypeScript, Java, SQL, C, C++, LaTeX\pdffakespace \\
+\textbf{Frameworks \& Infrastructure:}\pdffakespace\ React, Next.js, Node.js, Express, FastAPI, PostgreSQL, Redis, Docker, AWS, Caddy, Cloudflare R2, Linux\pdffakespace \\
+\textbf{AI/ML \& Agents:}\pdffakespace\ PyTorch, Keras, Scikit-learn, Pandas, FAISS, RAG, CNNs, LLM Prompting, Model Evaluation, MCP, Claude\pdffakespace
 }
 \end{itemize}
 
