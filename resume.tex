@@ -37,7 +37,7 @@
 
 \newcommand{\secfmt}[1]{\MakeUppercase{#1}\pdffakespace}
 \titleformat{\section}
-{\vspace{-10pt}\raggedright\fontsize{10}{12}\selectfont}
+{\vspace{-9pt}\raggedright\fontsize{10}{12}\selectfont}
 {}
 {0em}
 {\secfmt}
@@ -127,9 +127,9 @@ Software\pdffakespace\ engineer\pdffakespace\ who\pdffakespace\ ships\pdffakespa
 \resumeItemListStart
 \resumeItem{Led\pdffakespace\ a\pdffakespace\ team\pdffakespace\ of\pdffakespace\ 4\pdffakespace\ building\pdffakespace\ Penciil,\pdffakespace\ the\pdffakespace\ assessment\pdffakespace\ platform\pdffakespace\ a\pdffakespace\ school\pdffakespace\ grades\pdffakespace\ exams\pdffakespace\ on,\pdffakespace\ from\pdffakespace\ MVP\pdffakespace\ to\pdffakespace\ school\pdffakespace\ pilot.\pdffakespace}
 \resumeItem{Built\pdffakespace\ the\pdffakespace\ grading\pdffakespace\ workflow,\pdffakespace\ cutting\pdffakespace\ marking\pdffakespace\ time\pdffakespace\ 30\%\pdffakespace\ (10\pdffakespace\ to\pdffakespace\ 7\pdffakespace\ min/script)\pdffakespace\ in\pdffakespace\ a\pdffakespace\ 16-teacher,\pdffakespace\ 122-student\pdffakespace\ pilot.\pdffakespace}
-\resumeItem{Built\pdffakespace\ Prism,\pdffakespace\ a\pdffakespace\ response-grouping\pdffakespace\ pipeline:\pdffakespace\ a\pdffakespace\ pretrained\pdffakespace\ vision-language\pdffakespace\ model\pdffakespace\ transcribes\pdffakespace\ scanned\pdffakespace\ answers\pdffakespace\ to\pdffakespace\ text\pdffakespace\ or\pdffakespace\ LaTeX,\pdffakespace\ then\pdffakespace\ SymPy\pdffakespace\ (math)\pdffakespace\ and\pdffakespace\ sentence\pdffakespace\ embeddings\pdffakespace\ with\pdffakespace\ HDBSCAN\pdffakespace\ (text)\pdffakespace\ group\pdffakespace\ matching\pdffakespace\ answers\pdffakespace\ so\pdffakespace\ a\pdffakespace\ lecturer\pdffakespace\ grades\pdffakespace\ each\pdffakespace\ group\pdffakespace\ once;\pdffakespace\ low-confidence\pdffakespace\ ones\pdffakespace\ go\pdffakespace\ to\pdffakespace\ human\pdffakespace\ review.\pdffakespace}
-\resumeItem{Built\pdffakespace\ Roll\pdffakespace\ Call,\pdffakespace\ which\pdffakespace\ reads\pdffakespace\ each\pdffakespace\ booklet\textquotesingle{}s\pdffakespace\ barcode,\pdffakespace\ name\pdffakespace\ and\pdffakespace\ ID\pdffakespace\ and\pdffakespace\ matches\pdffakespace\ it\pdffakespace\ to\pdffakespace\ the\pdffakespace\ student\pdffakespace\ database,\pdffakespace\ flagging\pdffakespace\ low-confidence\pdffakespace\ cases\pdffakespace\ for\pdffakespace\ instructors;\pdffakespace\ 120\pdffakespace\ of\pdffakespace\ 122\pdffakespace\ pilot\pdffakespace\ booklets\pdffakespace\ (98.4\%)\pdffakespace\ matched.\pdffakespace}
-\resumeItem{Removed\pdffakespace\ database\pdffakespace\ contention\pdffakespace\ between\pdffakespace\ background\pdffakespace\ workers\pdffakespace\ (PostgreSQL\pdffakespace\ SKIP\pdffakespace\ LOCKED):\pdffakespace\ 500\pdffakespace\ booklets\pdffakespace\ now\pdffakespace\ compile\pdffakespace\ in\pdffakespace\ 25~s\pdffakespace\ vs\pdffakespace\ 178~s\pdffakespace\ with\pdffakespace\ 0\pdffakespace\ failures;\pdffakespace\ load-tested\pdffakespace\ at\pdffakespace\ 100\pdffakespace\ concurrent\pdffakespace\ lecturers,\pdffakespace\ 0\pdffakespace\ server\pdffakespace\ errors.\pdffakespace}
+\resumeItem{Built\pdffakespace\ Prism:\pdffakespace\ a\pdffakespace\ pretrained\pdffakespace\ vision-language\pdffakespace\ model\pdffakespace\ transcribes\pdffakespace\ answers\pdffakespace\ to\pdffakespace\ text\pdffakespace\ or\pdffakespace\ LaTeX;\pdffakespace\ SymPy\pdffakespace\ (math)\pdffakespace\ and\pdffakespace\ HDBSCAN\pdffakespace\ on\pdffakespace\ sentence\pdffakespace\ embeddings\pdffakespace\ (text)\pdffakespace\ group\pdffakespace\ answers\pdffakespace\ so\pdffakespace\ each\pdffakespace\ is\pdffakespace\ graded\pdffakespace\ once;\pdffakespace\ low-confidence\pdffakespace\ ones\pdffakespace\ get\pdffakespace\ human\pdffakespace\ review.\pdffakespace}
+\resumeItem{Built\pdffakespace\ Roll\pdffakespace\ Call,\pdffakespace\ which\pdffakespace\ matches\pdffakespace\ each\pdffakespace\ booklet\pdffakespace\ to\pdffakespace\ a\pdffakespace\ student\pdffakespace\ by\pdffakespace\ barcode,\pdffakespace\ name\pdffakespace\ and\pdffakespace\ ID\pdffakespace\ and\pdffakespace\ flags\pdffakespace\ low-confidence\pdffakespace\ cases\pdffakespace\ for\pdffakespace\ instructors;\pdffakespace\ 120\pdffakespace\ of\pdffakespace\ 122\pdffakespace\ pilot\pdffakespace\ booklets\pdffakespace\ (98.4\%)\pdffakespace\ matched.\pdffakespace}
+\resumeItem{Removed\pdffakespace\ database\pdffakespace\ contention\pdffakespace\ between\pdffakespace\ workers\pdffakespace\ (PostgreSQL\pdffakespace\ SKIP\pdffakespace\ LOCKED):\pdffakespace\ 500\pdffakespace\ booklets\pdffakespace\ compile\pdffakespace\ in\pdffakespace\ 25~s\pdffakespace\ vs\pdffakespace\ 178~s\pdffakespace\ with\pdffakespace\ 0\pdffakespace\ failures;\pdffakespace\ load-tested\pdffakespace\ at\pdffakespace\ 100\pdffakespace\ concurrent\pdffakespace\ lecturers,\pdffakespace\ 0\pdffakespace\ server\pdffakespace\ errors.\pdffakespace}
 \resumeItemListEnd
 
 \resumeSubheading
@@ -173,7 +173,7 @@ Software\pdffakespace\ engineer\pdffakespace\ who\pdffakespace\ ships\pdffakespa
 {}
 \resumeItemListStart
 \resumeItem{Built\pdffakespace\ a\pdffakespace\ personal\pdffakespace\ PaaS\pdffakespace\ that\pdffakespace\ hosts\pdffakespace\ 8\pdffakespace\ of\pdffakespace\ my\pdffakespace\ sites:\pdffakespace\ a\pdffakespace\ git\pdffakespace\ push\pdffakespace\ fires\pdffakespace\ a\pdffakespace\ GitHub\pdffakespace\ webhook,\pdffakespace\ a\pdffakespace\ BullMQ\pdffakespace\ worker\pdffakespace\ builds\pdffakespace\ a\pdffakespace\ commit-tagged\pdffakespace\ image,\pdffakespace\ and\pdffakespace\ the\pdffakespace\ app\pdffakespace\ goes\pdffakespace\ live\pdffakespace\ at\pdffakespace\ its\pdffakespace\ own\pdffakespace\ subdomain\pdffakespace\ with\pdffakespace\ automatic\pdffakespace\ HTTPS\pdffakespace\ via\pdffakespace\ Caddy.\pdffakespace}
-\resumeItem{Made\pdffakespace\ deploys\pdffakespace\ zero-downtime:\pdffakespace\ each\pdffakespace\ new\pdffakespace\ container\pdffakespace\ must\pdffakespace\ pass\pdffakespace\ a\pdffakespace\ health\pdffakespace\ check\pdffakespace\ before\pdffakespace\ Caddy\pdffakespace\ switches\pdffakespace\ traffic,\pdffakespace\ with\pdffakespace\ one-click\pdffakespace\ rollback\pdffakespace\ that\pdffakespace\ skips\pdffakespace\ the\pdffakespace\ rebuild;\pdffakespace\ hardened\pdffakespace\ the\pdffakespace\ VPS\pdffakespace\ (firewall,\pdffakespace\ key-only\pdffakespace\ SSH,\pdffakespace\ fail2ban).\pdffakespace}
+\resumeItem{Made\pdffakespace\ deploys\pdffakespace\ zero-downtime:\pdffakespace\ a\pdffakespace\ new\pdffakespace\ container\pdffakespace\ must\pdffakespace\ pass\pdffakespace\ a\pdffakespace\ health\pdffakespace\ check\pdffakespace\ before\pdffakespace\ Caddy\pdffakespace\ switches\pdffakespace\ traffic,\pdffakespace\ with\pdffakespace\ one-click\pdffakespace\ rollback\pdffakespace\ that\pdffakespace\ skips\pdffakespace\ the\pdffakespace\ rebuild;\pdffakespace\ hardened\pdffakespace\ the\pdffakespace\ VPS\pdffakespace\ (firewall,\pdffakespace\ key-only\pdffakespace\ SSH,\pdffakespace\ fail2ban).\pdffakespace}
 \resumeItem{Cut\pdffakespace\ hosting\pdffakespace\ costs\pdffakespace\ about\pdffakespace\ 70\%\pdffakespace\ (\$60\pdffakespace\ to\pdffakespace\ \$17/month)\pdffakespace\ by\pdffakespace\ moving\pdffakespace\ 8\pdffakespace\ sites\pdffakespace\ onto\pdffakespace\ one\pdffakespace\ VPS\pdffakespace\ with\pdffakespace\ R2\pdffakespace\ backups.\pdffakespace}
 \resumeItemListEnd
 
@@ -190,11 +190,11 @@ Software\pdffakespace\ engineer\pdffakespace\ who\pdffakespace\ ships\pdffakespa
 
 %-----------SKILLS-----------
 \section{Technical Skills}
-\begin{itemize}[leftmargin=0.15in, label={}, topsep=2pt]
-\small
+\begin{itemize}[leftmargin=0in, label={}, topsep=2pt]
+\fontsize{9.5}{11.5}\selectfont
 \item{
 \textbf{Languages:}\pdffakespace\ Python, JavaScript, TypeScript, Java, SQL, C, C++, LaTeX\pdffakespace \\
-\textbf{Frameworks \& Infrastructure:}\pdffakespace\ React, Next.js, Node.js, Express, FastAPI, PostgreSQL, Redis, Docker, AWS, Caddy, Cloudflare R2, Linux\pdffakespace \\
+\textbf{Frameworks \& Tools:}\pdffakespace\ React, Next.js, Node.js, Express, FastAPI, PostgreSQL, Redis, Docker, AWS, Caddy, Cloudflare R2, Linux\pdffakespace \\
 \textbf{AI/ML \& Agents:}\pdffakespace\ PyTorch, Keras, Scikit-learn, Pandas, FAISS, RAG, CNNs, LLM Prompting, Model Evaluation, MCP, Claude\pdffakespace
 }
 \end{itemize}
